@@ -10,7 +10,8 @@ set(CMAKE_SYSTEM_PROCESSOR arm)
 set(ARM_TOOLCHAIN_DIR "" CACHE PATH "Directory containing arm-none-eabi-gcc (leave empty to search for it)")
 if(NOT ARM_TOOLCHAIN_DIR)
   file(GLOB _default_dirs
-       "C:/Program Files*/Arm GNU Toolchain arm-none-eabi/*/bin"
+       "C:/Program Files*/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/*/bin"   # newer installers
+       "C:/Program Files*/Arm GNU Toolchain arm-none-eabi/*/bin"   # older installers
        "/opt/arm-gnu-toolchain-*/bin"
        "/Applications/ArmGNUToolchain/*/arm-none-eabi/bin")
   list(SORT _default_dirs ORDER DESCENDING)   # newest version first
